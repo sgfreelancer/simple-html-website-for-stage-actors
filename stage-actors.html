@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Stage Actors Hub</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+      line-height:1.6;
+    }
+
+    header{
+      background:#111;
+      color:#fff;
+      padding:20px 0;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:40px;
+      margin-bottom:10px;
+    }
+
+    nav{
+      margin-top:10px;
+    }
+
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1503095396549-807759245b35?q=80&w=1200') center/cover no-repeat;
+      height:400px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+    }
+
+    .hero-content{
+      background:rgba(0,0,0,0.6);
+      padding:30px;
+      border-radius:10px;
+    }
+
+    .hero h2{
+      font-size:42px;
+      margin-bottom:15px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      padding:12px 25px;
+      background:#e63946;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      font-weight:bold;
+    }
+
+    .section{
+      padding:60px 10%;
+      text-align:center;
+    }
+
+    .section h2{
+      margin-bottom:20px;
+      font-size:32px;
+      color:#111;
+    }
+
+    .actors{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+      border-radius:10px;
+    }
+
+    .card h3{
+      margin:15px 0 10px;
+    }
+
+    .events{
+      background:#222;
+      color:white;
+    }
+
+    .event-box{
+      margin-top:30px;
+    }
+
+    .event-box p{
+      margin:10px 0;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:30px;
+      }
+
+      header h1{
+        font-size:30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Stage Actors Hub</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Actors</a>
+      <a href="#">Shows</a>
+      <a href="#">Gallery</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Where Theatre Comes Alive</h2>
+      <p>Celebrating talented stage actors and unforgettable performances.</p>
+      <a href="#" class="btn">Explore Shows</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Featured Stage Actors</h2>
+
+    <div class="actors">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=600" alt="Actor">
+        <h3>Daniel Brooks</h3>
+        <p>Drama and classical theatre performer with 10+ years of stage experience.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=600" alt="Actor">
+        <h3>Emma Carter</h3>
+        <p>Known for emotional performances in musical and contemporary theatre.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=600" alt="Actor">
+        <h3>Michael Lee</h3>
+        <p>Specialist in comedy, live improvisation, and Shakespearean roles.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section events">
+    <h2>Upcoming Theatre Shows</h2>
+
+    <div class="event-box">
+      <p><strong>Romeo & Juliet</strong> – June 10, 2026</p>
+      <p><strong>The Phantom Stage</strong> – July 02, 2026</p>
+      <p><strong>Modern Spotlight</strong> – August 15, 2026</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>About Us</h2>
+    <p>
+      Stage Actors Hub is dedicated to promoting theatre artists, live performances,
+      and dramatic storytelling. We connect actors, directors, and audiences through
+      inspiring stage productions and events.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 Stage Actors Hub | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
